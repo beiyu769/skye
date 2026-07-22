@@ -1,0 +1,137 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>最后一公里Delivery - 10+ Carriers, 98.9% On-Time, Every ZIP | Haulmax</title><meta name="description" content="Haulmax last-mile delivery: 10+ carriers, 98.9% on-time. Heavy goods up to 150lb. Smart routing. Standard parcel, oversized, white-glove, same-day, international. Every US ZIP code covered."><style>
+  :root {
+    --red: #D32F2F; --red-dark: #B71C1C; --red-light: #FF5252;
+    --orange: #FF7F00; --orange-light: #FFA040; --navy: #1A3C5E;
+    --white: #FFFFFF; --bg: #FAFAFA; --bg-warm: #FFF5F5;
+    --text: #1A1A1A; --text-light: #555555; --text-muted: #999999;
+    --border: #E8E8E8; --shadow: 0 20px 60px rgba(0,0,0,0.08);
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Inter','Segoe UI',-apple-system,sans-serif; color:var(--text); background:var(--white); line-height:1.6; overflow-x:hidden; padding-top:70px; }
+  a { text-decoration:none; color:inherit; }
+  img { max-width:100%; height:auto; display:block; }
+  .container { max-width:1200px; margin:0 auto; padding:0 40px; }
+  .section-label { display:inline-block; font-size:11px; font-weight:700; color:var(--red); text-transform:uppercase; letter-spacing:3px; margin-bottom:12px; background:var(--bg-warm); padding:4px 12px; border-radius:4px; }
+  .section-title { font-size:38px; font-weight:800; letter-spacing:-0.8px; line-height:1.15; margin-bottom:16px; }
+  .section-sub { font-size:16px; color:var(--text-light); max-width:640px; line-height:1.7; }
+  nav { position:fixed; top:0; left:0; right:0; background:rgba(255,255,255,0.97); backdrop-filter:blur(16px); z-index:1000; padding:0 60px; height:70px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid transparent; transition:all 0.3s; }
+  nav.scrolled { border-bottom-color:var(--border); box-shadow:0 2px 20px rgba(0,0,0,0.06); }
+  .nav-logo { font-size:22px; font-weight:800; color:var(--red); letter-spacing:-0.5px; }
+  .nav-links { display:flex; gap:32px; list-style:none; align-items:center; }
+  .nav-links a { font-size:14px; font-weight:500; color:var(--text); transition:color 0.15s; padding:4px 0; }
+  .nav-links a:hover, .nav-links a.active { color:var(--red); }
+  .nav-dropdown { position:relative; }
+  .nav-dropdown-menu { display:none; position:absolute; top:100%; left:-12px; background:white; border-radius:10px; box-shadow:0 10px 40px rgba(0,0,0,0.12); min-width:220px; padding:10px 0; z-index:10; }
+  .nav-dropdown:hover .nav-dropdown-menu { display:block; }
+  .nav-dropdown-menu a { display:block; padding:10px 20px; font-size:13px; color:var(--text-light); white-space:nowrap; }
+  .nav-dropdown-menu a:hover { background:var(--bg-warm); color:var(--red); }
+  .nav-cta { background:var(--red); color:var(--white); padding:10px 24px; border-radius:8px; font-weight:600; font-size:14px; transition:all 0.2s; }
+  .nav-cta:hover { background:var(--red-dark); transform:translateY(-1px); }
+
+  .nav-lang { border:1px solid var(--red); color:var(--red); padding:9px 16px; border-radius:8px; font-weight:600; font-size:14px; transition:all 0.2s; }
+  .nav-lang:hover { background:var(--red); color:white; }
+  .page-hero { background:linear-gradient(160deg, var(--red) 0%, var(--red-dark) 100%); color:white; padding:100px 60px 80px; text-align:center; position:relative; overflow:hidden; }
+  .page-hero h1 { font-size:48px; font-weight:800; letter-spacing:-1px; position:relative; margin-bottom:16px; }
+  .page-hero p { font-size:17px; opacity:0.9; max-width:680px; margin:0 auto; position:relative; line-height:1.7; }
+  .breadcrumb { font-size:13px; opacity:0.6; margin-bottom:16px; position:relative; }
+  .breadcrumb a { color:white; text-decoration:underline; }
+  .cards-2 { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+  .cards-3 { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .cards-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+  .card { background:white; border:1px solid var(--border); border-radius:16px; padding:36px; transition:all 0.25s; }
+  .card:hover { box-shadow:0 12px 40px rgba(0,0,0,0.06); transform:translateY(-4px); border-color:transparent; }
+  .card-3d { background:white; border:1px solid var(--border); border-radius:16px; padding:36px; transition:all 0.3s; }
+  .card-3d:hover { box-shadow:0 16px 48px rgba(0,0,0,0.08); transform:translateY(-6px); border-color:transparent; }
+  .icon-3d { width:56px; height:56px; border-radius:14px; display:flex; align-items:center; justify-content:center; margin-bottom:20px; box-shadow:0 4px 14px rgba(0,0,0,0.1); }
+  .icon-3d.red { background:linear-gradient(135deg,var(--red),var(--red-light)); color:white; }
+  .icon-3d.orange { background:linear-gradient(135deg,var(--orange),var(--orange-light)); color:white; }
+  .icon-3d.navy { background:linear-gradient(135deg,var(--navy),#2A5A8E); color:white; }
+  .icon-3d svg { width:24px; height:24px; }
+  .metric-row { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+  .metric-card { background:var(--white); border:1px solid var(--border); border-radius:14px; padding:36px 24px; text-align:center; transition:all 0.2s; }
+  .metric-card:hover { box-shadow:0 8px 32px rgba(0,0,0,0.05); transform:translateY(-2px); }
+  .metric-card .num { font-size:44px; font-weight:800; color:var(--red); letter-spacing:-1.5px; line-height:1; }
+  .metric-card .label { font-size:13px; color:var(--text-light); margin-top:10px; font-weight:600; }
+  .guarantee-card { background:white; border-radius:16px; padding:32px; text-align:center; border:1px solid var(--border); transition:all 0.25s; }
+  .guarantee-card:hover { box-shadow:0 12px 40px rgba(0,0,0,0.06); transform:translateY(-4px); border-color:var(--red); }
+  .guarantee-card img { width:48px; height:48px; margin:0 auto 16px; }
+  .guarantee-card h3 { font-size:17px; font-weight:700; color:var(--red); margin-bottom:8px; }
+  .guarantee-card p { font-size:14px; color:var(--text-light); line-height:1.6; }
+  .btn { display:inline-block; padding:14px 32px; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; transition:all 0.2s; text-align:center; }
+  .btn-red { background:var(--red); color:white; }
+  .btn-red:hover { background:var(--red-dark); transform:translateY(-1px); box-shadow:0 6px 20px rgba(211,47,47,0.3); }
+  .btn-orange { background:var(--orange); color:white; }
+  .btn-orange:hover { background:#E67000; transform:translateY(-1px); box-shadow:0 6px 20px rgba(255,127,0,0.3); }
+  .btn-white { background:white; color:var(--red); }
+  .btn-white:hover { transform:translateY(-1px); box-shadow:0 6px 20px rgba(255,255,255,0.25); }
+  .btn-outline { border:2px solid var(--red); color:var(--red); background:transparent; }
+  .btn-outline:hover { background:var(--red); color:white; }
+  section { padding:88px 0; }
+  .section-dark { background:var(--navy); color:white; }
+  .section-dark .section-title { color:white; }
+  .section-dark .section-label { background:rgba(255,255,255,0.1); color:var(--orange); }
+  .section-gray { background:var(--bg); }
+  .section-warm { background:var(--bg-warm); }
+  .cta-banner { background:linear-gradient(160deg, var(--red) 0%, var(--red-dark) 100%); color:white; text-align:center; padding:88px 60px; position:relative; overflow:hidden; }
+  .cta-banner h2 { font-size:40px; font-weight:800; letter-spacing:-0.8px; position:relative; }
+  .cta-banner p { font-size:17px; opacity:0.9; margin:14px 0 32px; position:relative; }
+  .footer { background:#0F1A2E; color:rgba(255,255,255,0.7); padding:64px 60px 32px; }
+  .footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:48px; max-width:1200px; margin:0 auto; }
+  .footer h5 { color:white; font-size:15px; margin-bottom:16px; font-weight:700; }
+  .footer a { display:block; color:rgba(255,255,255,0.5); font-size:13px; margin-bottom:10px; transition:color 0.2s; }
+  .footer a:hover { color:var(--orange); }
+  .footer-col p { font-size:13px; line-height:1.7; margin-bottom:12px; }
+  .social-links { display:flex; gap:10px; }
+  .social-btn { width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.15); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; transition:all 0.2s; color:rgba(255,255,255,0.5); }
+  .social-btn:hover { border-color:var(--orange); color:var(--orange); }
+  .footer-bottom { text-align:center; padding-top:32px; margin-top:32px; border-top:1px solid rgba(255,255,255,0.08); font-size:12px; opacity:0.5; display:flex; justify-content:space-between; max-width:1200px; margin-left:auto; margin-right:auto; }
+  .text-center { text-align:center; }
+  .mt-2 { margin-top:32px; }
+  .mt-3 { margin-top:48px; }
+  .highlight { color:var(--red); font-weight:700; }
+  .heavy-tag { display:inline-block; background:var(--orange); color:white; padding:2px 10px; border-radius:4px; font-size:11px; font-weight:700; margin-left:8px; vertical-align:middle; }
+  .fade-in { opacity:0; transform:translateY(24px); transition:all 0.6s ease; }
+  .fade-in.visible { opacity:1; transform:translateY(0); }
+  .partner-strip { background:white; border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:32px 0; text-align:center; overflow:hidden; }
+  .partner-label { font-size:12px; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:2px; margin-bottom:16px; }
+  .partner-logos { display:flex; gap:36px; justify-content:center; align-items:center; flex-wrap:wrap; }
+  .partner-logo { font-weight:800; font-size:20px; color:var(--text-light); opacity:0.5; transition:opacity 0.3s; }
+  .partner-logo:hover { opacity:1; }
+  .testimonial-slide { display:none; }
+  .testimonial-slide.active { display:block; }
+  .testimonial-stars { color:var(--orange); font-size:16px; margin-bottom:12px; }
+  .testimonial-quote { font-size:17px; line-height:1.8; font-style:italic; color:var(--text); margin-bottom:16px; }
+  .testimonial-author { font-weight:700; color:var(--red); font-size:15px; }
+  .testimonial-role { font-size:13px; color:var(--text-muted); }
+  .tab-bar { display:flex; gap:4px; margin-bottom:32px; background:var(--bg-warm); border-radius:14px; padding:6px; }
+  .tab-btn { flex:1; padding:14px 20px; border-radius:10px; font-weight:600; font-size:15px; cursor:pointer; border:none; background:transparent; color:var(--text-light); transition:all 0.25s; text-align:center; }
+  .tab-btn.active { background:var(--red); color:white; box-shadow:0 4px 14px rgba(211,47,47,0.25); }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:block; }
+  .faq-item { border-bottom:1px solid var(--border); padding:20px 0; cursor:pointer; }
+  .faq-q { font-weight:700; font-size:16px; display:flex; justify-content:space-between; align-items:center; }
+  .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease,padding-top 0.35s; color:var(--text-light); line-height:1.7; font-size:15px; }
+  .faq-item.open .faq-a { max-height:300px; padding-top:12px; }
+  .faq-q .indicator { width:28px; height:28px; border-radius:50%; background:var(--bg-warm); display:flex; align-items:center; justify-content:center; font-size:18px; color:var(--red); flex-shrink:0; transition:transform 0.3s; }
+  .faq-item.open .faq-q .indicator { transform:rotate(45deg); background:var(--red); color:white; }
+  .form-row { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
+  .form-group { margin-bottom:16px; }
+  .form-group label { display:block; font-size:13px; font-weight:600; margin-bottom:6px; color:var(--text); }
+  .form-group input,.form-group select,.form-group textarea { width:100%; padding:12px 16px; border:1px solid var(--border); border-radius:8px; font-size:14px; color:var(--text); transition:border-color 0.2s; background:white; font-family:inherit; }
+  .form-group input:focus,.form-group select:focus,.form-group textarea:focus { outline:none; border-color:var(--red); box-shadow:0 0 0 3px rgba(211,47,47,0.08); }
+  @media(max-width:992px) { .cards-2,.cards-3 { grid-template-columns:1fr; } .cards-4 { grid-template-columns:repeat(2,1fr); } .metric-row { grid-template-columns:repeat(2,1fr); } .footer-grid { grid-template-columns:repeat(2,1fr); } nav { padding:0 24px; } .nav-links { gap:16px; } .section-title { font-size:28px; } }
+  @media(max-width:640px) { .cards-4,.metric-row { grid-template-columns:1fr; } .footer-grid { grid-template-columns:1fr; } .page-hero h1 { font-size:32px; } }
+</style><style>.page-hero::before{content:"";position:absolute;inset:0;background:url("https://haulmax.com/wp-content/uploads/2024/11/HAULMAX-1024x724.jpg") center/cover;opacity:0.12;}.process-flow{display:flex;gap:0;margin:32px 0;overflow-x:auto;}.process-step{flex:1;min-width:180px;text-align:center;padding:24px 16px;position:relative;}.process-step::after{content:"→";position:absolute;right:-8px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--orange);font-weight:700;}.process-step:last-child::after{display:none;}.process-icon{width:64px;height:64px;background:var(--red);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;}.process-step h4{font-size:16px;margin-bottom:8px;}.process-step p{font-size:13px;color:var(--text-light);}.compare-table{width:100%;border-collapse:collapse;margin:24px 0;}.compare-table th{background:var(--red);color:white;padding:14px 16px;text-align:left;font-size:14px;}.compare-table td{padding:14px 16px;border-bottom:1px solid var(--border);font-size:14px;}.compare-table tr:nth-child(even){background:#FAFAFA;}.compare-table .check{color:green;font-weight:700;}.compare-table .cross{color:var(--text-muted);}details{margin-bottom:12px;border:1px solid var(--border);border-radius:12px;overflow:hidden;}details summary{padding:16px 20px;font-weight:600;font-size:15px;cursor:pointer;background:#FAFAFA;list-style:none;}details summary::after{content:"+";float:right;font-size:20px;color:var(--red);}details[open] summary::after{content:"−";}details .detail-body{padding:16px 20px;font-size:14px;color:var(--text-light);line-height:1.7;}</style></head><body><nav><a href="index-zh.html" class="nav-logo">HAULMAX</a><ul class="nav-links"><li><a href="index-zh.html" class="">首页</a></li><li class="nav-dropdown"><a href="services-last-mile-delivery-zh.html" class="active">服务</a><div class="nav-dropdown-menu"><a href="services-warehouse-fulfillment-zh.html">仓储履约</a><a href="services-port-to-door-trucking-zh.html">港口到门运输</a><a href="services-last-mile-delivery-zh.html">最后一公里配送</a></div></li><li><a href="about-zh.html" class="">关于我们</a></li><li><a href="resources-zh.html" class="">资源中心</a></li><li><a href="careers-zh.html" class="">加入我们</a></li><li><a href="contact-zh.html" class="">联系我们</a></li></ul><a href="services-last-mile-delivery.html" class="nav-lang">EN</a>
+<a href="contact-zh.html" class="nav-cta">获取报价</a></nav><div class="page-hero"><div class="breadcrumb"><a href="index-zh.html">首页</a> / 服务 / 最后一公里Delivery</div><h1>守护客户体验的<span style="color:var(--orange);">最后一公里配送</span></h1><p>10 余家承运商。覆盖全美每一个邮编。准时率 98.9%。重货最高 150 磅。智能路由为每一个包裹平衡速度、成本与可靠性。</p></div><section><div class="container"><h2 class="section-title">我们的服务</h2><p class="section-sub">最后一公里配送不只是把箱子送到。它是你品牌体验的最后一刻——也是客户记忆最深的一刻。我们把每一次配送，都当作决定你下一条好评的关键。</p><div style="margin-top:32px;"><div class="cards-3"><div class="card-3d fade-in"><div class="icon-3d red"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><circle cx="16" cy="16" r="12"/><path d="M16 10v6l4 4"/></svg></div><h3>智能承运商路由</h3><p style="color:var(--text-light);">对 10 余家承运商，按成本、时效、破损率与准时率逐单评分。系统为特定邮编、重量与服务等级，自动匹配最优承运商——无人工干预，无偏见。</p></div><div class="card-3d fade-in"><div class="icon-3d orange"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="16" r="3"/><circle cx="22" cy="16" r="3"/></svg></div><h3>标准包裹</h3><p style="color:var(--text-light);">覆盖 USPS、UPS、FedEx 及区域承运商的经济与加急选项。西海岸次日达，全国 2-3 天。自动生成面单并回传物流轨迹至你的店铺。</p></div><div class="card-3d fade-in"><div class="icon-3d navy"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M16 12v8M12 16h8"/></svg></div><h3>大件与超重货</h3><p style="color:var(--text-light);">最高 150 磅。家具、健身器材、家电、商用货物。可选白手套配送：入户摆放、组装、包装清走。专业承运商，绝不会把你的产品当普通包裹对待。</p></div><div class="card-3d fade-in"><div class="icon-3d red"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><path d="M4 8h24M4 16h24M4 24h16"/></svg></div><h3>当日达与时效紧急件</h3><p style="color:var(--text-light);">部分都会区支持。西海岸都会区中午前下单、傍晚送达。时效紧急件可选加急空运——替换件、活动物料、紧急客户挽回。</p></div><div class="card-3d fade-in"><div class="icon-3d orange"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><rect x="4" y="6" width="24" height="20" rx="2"/><circle cx="12" cy="16" r="3"/><circle cx="22" cy="16" r="3"/></svg></div><h3>国际运输</h3><p style="color:var(--text-light);">从四大美国仓库发往加拿大、墨西哥、英国/欧盟及亚太。提供清关文件、HS 编码、关税计算。已集成进你的履约流程——而非独立环节。</p></div><div class="card-3d fade-in"><div class="icon-3d navy"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><path d="M8 8l16 16M8 24L24 8"/></svg></div><h3>退货与逆向物流</h3><p style="color:var(--text-light);">下单时或按需自动生成退货面单。退货处理 15 天闭环。质检、分级、回库、翻新或清货。完整逆向物流链路。</p></div></div></div></div></section>
+<section class="section-gray"><div class="container text-center"><div class="section-label">覆盖地图</div><h2 class="section-title">一张网络，<span style="color:var(--red);">覆盖每一个邮编</span></h2><p class="section-sub" style="margin:0 auto 32px;">从四大区域枢纽出发，末端配送路线覆盖全美 100% 的邮编——从海岸到内陆，从都市到乡镇。</p><div style="position:relative;max-width:700px;margin:0 auto;"><svg viewBox="0 0 600 360" style="width:100%;height:auto;"><path d="M80,70 L180,50 L240,55 L260,40 L310,35 L350,45 L380,55 L420,50 L470,60 L510,70 L530,85 L540,100 L525,115 L510,130 L490,140 L470,135 L440,145 L420,130 L390,135 L360,145 L340,130 L320,140 L295,150 L280,160 L270,180 L280,195 L290,210 L275,225 L255,230 L240,220 L230,200 L215,210 L195,225 L175,215 L155,220 L140,210 L130,195 L145,175 L160,165 L175,155 L190,145 L180,130 L165,120 L145,110 L125,100 L105,90 L95,80 Z" fill="#F0F0F5" stroke="#CCC" stroke-width="1"/><circle cx="85" cy="165" r="20" fill="none" stroke="#D32F2F" stroke-width="3" stroke-dasharray="4 3"/><circle cx="85" cy="165" r="5" fill="#D32F2F"/><text x="85" y="200" text-anchor="middle" font-size="11" font-weight="700" fill="#D32F2F">加州</text><circle cx="465" cy="140" r="20" fill="none" stroke="#D32F2F" stroke-width="3" stroke-dasharray="4 3"/><circle cx="465" cy="140" r="5" fill="#D32F2F"/><text x="465" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="#D32F2F">新泽西</text><circle cx="410" cy="200" r="20" fill="none" stroke="#D32F2F" stroke-width="3" stroke-dasharray="4 3"/><circle cx="410" cy="200" r="5" fill="#D32F2F"/><text x="410" y="235" text-anchor="middle" font-size="11" font-weight="700" fill="#D32F2F">佐治亚</text><circle cx="265" cy="240" r="20" fill="none" stroke="#D32F2F" stroke-width="3" stroke-dasharray="4 3"/><circle cx="265" cy="240" r="5" fill="#D32F2F"/><text x="265" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#D32F2F">德州</text><line x1="85" y1="165" x2="300" y2="180" stroke="#FF7F00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/><line x1="465" y1="140" x2="300" y2="180" stroke="#FF7F00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/><line x1="410" y1="200" x2="300" y2="180" stroke="#FF7F00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/><line x1="265" y1="240" x2="300" y2="180" stroke="#FF7F00" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/><circle cx="300" cy="180" r="8" fill="#1A3C5E"/><text x="300" y="184" text-anchor="middle" font-size="10" font-weight="700" fill="white">美</text></svg></div></div></section>
+<section><div class="container"><div class="section-label">承运商网络</div><h2 class="section-title" style="font-size:46px;">10+ <span style="color:var(--red);">家承运商</span></h2><p class="section-sub">一次集成，每一种配送选择。我们跨全国、区域与专业承运商逐单评分路由，让每个包裹都跑在最合适的网络上。</p><div class="cards-4" style="margin-top:32px;"><div class="card-3d fade-in"><div class="icon-3d red"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><rect x="4" y="10" width="24" height="14" rx="2"/><circle cx="10" cy="24" r="3"/><circle cx="22" cy="24" r="3"/></svg></div><h3>全国包裹</h3><p style="color:var(--text-light);font-size:14px;">UPS、FedEx、USPS 提供标准与加急的全国覆盖，全程追踪。</p></div><div class="card-3d fade-in"><div class="icon-3d orange"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><path d="M4 8h24M4 16h24M4 24h16"/></svg></div><h3>区域承运商</h3><p style="color:var(--text-light);font-size:14px;">本地专家，在密集都会区比全国网络更便宜、更快。</p></div><div class="card-3d fade-in"><div class="icon-3d navy"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><rect x="4" y="6" width="24" height="20" rx="2"/><path d="M16 12v8M12 16h8"/></svg></div><h3>重货与超大件</h3><p style="color:var(--text-light);font-size:14px;">白手套与货运网络，承运最高 150 磅——家具、健身器材、家电。</p></div><div class="card-3d fade-in"><div class="icon-3d red"><svg viewBox="0 0 32 32" fill="none" stroke="white" stroke-width="2"><circle cx="16" cy="16" r="12"/><path d="M16 10v6l4 4"/></svg></div><h3>当日达与时效件</h3><p style="color:var(--text-light);font-size:14px;">都会区当日达与加急空运，用于替换件、活动物料与紧急客户挽回。</p></div></div></div></section>
+<section class="section-dark"><div class="container"><div class="section-label">配送时效</div><h2 class="section-title">选一个契合此刻的<span style="color:var(--orange);">速度档位</span></h2><div class="cards-3" style="margin-top:32px;"><div class="card fade-in" style="padding:36px;border-top:4px solid var(--text-muted);"><h3 style="font-size:20px;margin-bottom:8px;">标准</h3><div style="font-size:36px;font-weight:800;color:var(--text-light);margin-bottom:12px;">2-3 <span style="font-size:16px;">天</span></div><p style="color:var(--text-light);font-size:14px;line-height:1.6;">通过全国与区域承运商的经济型陆运。西海岸次日达。自动生成面单并回传物流轨迹至你的店铺。</p></div><div class="card fade-in" style="padding:36px;border-top:4px solid var(--orange);"><h3 style="font-size:20px;margin-bottom:8px;">加急</h3><div style="font-size:36px;font-weight:800;color:var(--orange);margin-bottom:12px;">1-2 <span style="font-size:16px;">天</span></div><p style="color:var(--text-light);font-size:14px;line-height:1.6;">针对时效敏感订单的优先空运与陆运。更快的时效、更高的准时信心，适合补货与礼赠场景。</p></div><div class="card fade-in" style="padding:36px;border-top:4px solid var(--red);"><h3 style="font-size:20px;margin-bottom:8px;">当日达</h3><div style="font-size:36px;font-weight:800;color:var(--red);margin-bottom:12px;"><12 <span style="font-size:16px;">小时</span></div><p style="color:var(--text-light);font-size:14px;line-height:1.6;">符合条件的都会区当日派单。中午前下单，傍晚送达。适合紧急替换件与产品发布。</p></div></div></div></section>
+<section class="section-gray"><div class="container"><div class="section-label">常见问题</div><h2 class="section-title">最后一公里<span style="color:var(--red);">常见问题</span></h2><div style="max-width:720px;margin:32px auto 0;"><details><summary>你们用哪些承运商？</summary><div class="detail-body">我们与 10 余家末端承运商保持合作，包括全国型（UPS、FedEx、USPS）及专注大件、白手套、时效件的区域专家。系统对每家承运商按成本、时效、破损率与准时率逐单评分，再自动路由以求最优。</div></details><details><summary>你们的准时送达率是多少？</summary><div class="detail-body">全承运商、全服务等级下准时送达率 98.9%。西海岸通常次日达，东海岸 2-3 天。延迟配送自动追踪并自动补偿——无需手动索赔。</div></details><details><summary>你们处理大件或重货吗？</summary><div class="detail-body">处理。我们专长于最高 150 磅的重货，包括大件健身器材、家具、家电与商用设备。可选白手套配送，含入户摆放、组装与包装清走。</div></details><details><summary>你们能从美国仓库发国际件吗？</summary><div class="detail-body">可以。我们四大仓库均支持国际运输。承运商网络涵盖加拿大、墨西哥、英国/欧盟及亚太的国际专线。清关文件、HS 编码与关税计算可纳入履约流程。</div></details><details><summary>退货与逆向物流怎么处理？</summary><div class="detail-body">退货面单在客户下单时或按需自动生成。退货商品在收货后 15 天内完成质检、分级与处置。我们支持回库、翻新路由、清货与销毁等流程。</div></details></div></div></section>
+<section class="section-warm"><div class="container text-center"><div class="section-label">开始合作</div><h2 class="section-title">覆盖每一个邮编，跑在最合适的承运商上</h2><p class="section-sub" style="margin:0 auto 32px;">接入你的店铺，我们便将你的首批货物经承运商网络路由——在成本与速度间为你优化。</p><div style="max-width:560px;margin:0 auto;background:var(--white);border-radius:20px;padding:40px;border:1px solid var(--border);box-shadow:var(--shadow);"><div class="form-row"><div class="form-group"><label>姓名</label><input placeholder="您的姓名"></div><div class="form-group"><label>邮箱</label><input type="email" placeholder="you@company.com"></div></div><div class="form-group"><label>公司</label><input placeholder="公司名称"></div><div class="form-group"><label>月订单量</label><select><option>请选择...</option><option>1000 以下</option><option>1千-1万</option><option>1万-10万</option><option>10万以上</option></select></div><div class="form-group"><label>告诉我们你的需求</label><textarea rows="3" placeholder="你最常发往哪些地区？"></textarea></div><button class="btn btn-red" style="width:100%;padding:16px;">开始路由</button></div></div></section>
+<footer class="footer"><div class="footer-grid"><div class="footer-col"><h5>HAULMAX</h5><p>Your 最后一公里Bridge to the US Market. Founded by ecommerce operators, built for scaling businesses.</p><p style="opacity:0.4;">10401 7th St, Rancho Cucamonga, CA 91730<br>+1 (310) 363-0588</p></div><div class="footer-col"><h5>服务</h5><a href="services-warehouse-fulfillment-zh.html">仓储履约</a><a href="services-port-to-door-trucking-zh.html">港口到门运输</a><a href="services-last-mile-delivery-zh.html">最后一公里Delivery</a></div><div class="footer-col"><h5>公司</h5><a href="about-zh.html">关于我们</a><a href="careers-zh.html">加入我们</a><a href="resources-zh.html">资源中心</a><a href="contact-zh.html">联系我们</a></div><div class="footer-col"><h5>关注我们</h5><div class="social-links"><a href="#" class="social-btn">in</a><a href="#" class="social-btn">X</a><a href="#" class="social-btn">f</a><a href="#" class="social-btn">YT</a><a href="#" class="social-btn">We</a></div></div></div><div class="footer-bottom"><span>&copy; 2026 Haulmax, Inc. All rights reserved.</span><span><a href="#">隐私政策</a> &middot; <a href="#">服务条款</a></span></div></footer><script>
+window.addEventListener('scroll',()=>{document.querySelector('nav').classList.toggle('scrolled',window.scrollY>10)});
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:0.15});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',function(e){const t=document.querySelector(this.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}}));
+(function(){const slides=document.querySelectorAll('.testimonial-slide');if(slides.length>1){let i=0;setInterval(()=>{slides[i].classList.remove('active');i=(i+1)%slides.length;slides[i].classList.add('active')},5000)}})();
+</script></body></html>
